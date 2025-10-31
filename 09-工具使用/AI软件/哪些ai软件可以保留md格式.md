@@ -1,0 +1,2 @@
+deepseek需要从手机开电脑版然后复制
+claude可以直接从app复制

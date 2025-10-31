@@ -1,0 +1,8 @@
+# 忽略 Git 本地仓库目录
+.git/
+#
+# # 忽略 Obsidian 插件
+.obsidian/
+#
+# # 忽略回收站
+.trash/
